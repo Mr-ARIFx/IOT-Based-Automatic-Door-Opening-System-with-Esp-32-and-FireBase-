@@ -7,8 +7,8 @@
 #define WIFI_SSID       "PRIME"
 #define WIFI_PASSWORD   "012345678"
 
-#define API_KEY         "AIzaSyAXyklbySkeFOUc6gS6MntWyz2icImkW4E"
-#define DATABASE_URL    "https://smartdoor-f8abe-default-rtdb.asia-southeast1.firebasedatabase.app/"  
+#define API_KEY         "FireBase API Key"
+#define DATABASE_URL    "firebasedatabase app/"  
 
 // User Credentials (created in Firebase Auth)
 #define USER_EMAIL      "admin@test.com"
